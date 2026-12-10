@@ -163,7 +163,7 @@ defmodule Converger.MixProject do
   defp password_hasher_deps do
     case System.get_env("CONVERGER_PASSWORD_HASHER", "bcrypt") do
       "bcrypt" ->
-        [{:bcrypt_elixir, "~> 3.0"}]
+        [{:bcrypt_elixir, "~> 4.0"}]
 
       "pbkdf2" ->
         []
