@@ -79,7 +79,7 @@
     "prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/ws": "^8.18.2",
     "ajv": "^8.17.1",
     "json-schema-to-typescript": "^16.0.0",
@@ -87,6 +87,6 @@
     "typedoc": "^0.28.20",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2",
-    "ws": "^8.23.1"
+    "ws": "^8.23.2"
   }
 }
